@@ -49,6 +49,6 @@ Pipeline de higienização e padronização de dados comerciais com Pandas.
 
 ## 📫 Contato
 
-* 💼 [LinkedIn](https://linkedin.com)
-* 🌐 [Portfólio Web](https://github.io)
+* 💼 [LinkedIn](https://www.linkedin.com/in/ighor-arruda)
+* 🌐 [Portfólio Web](https://ighorarruda.github.io/)
 * 📧 ighor_arruda@hotmail.com
