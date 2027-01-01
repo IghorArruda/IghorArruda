@@ -23,7 +23,7 @@ Aplicação web mobile-first para gestão de inventário técnico externo, evita
 * **Tecnologias:** Python, Streamlit, SQLite, Pandas
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="Demonstração Controle de Estoque v2.0" width="320">
+  <img src="https://githubusercontent.com/IghorArruda/controle-estoque-pecas/main/demo_controle_estoque_v2_hd.gif" alt="Demonstração Controle de Estoque v2.0" width="320">
 </p>
 
 ---
