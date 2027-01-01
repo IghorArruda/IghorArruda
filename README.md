@@ -15,7 +15,7 @@ Profissional formado em Análise e Desenvolvimento de Sistemas, com experiência
 
 ## 🚀 Projetos em Destaque
 
-### 📦 [Controle de Estoque de Peças (v2.0)](https://github.com)
+### 📦 [Controle de Estoque de Peças (v2.0)](https://github.com/IghorArruda/controle-estoque-pecas).
 Aplicação web mobile-first para gestão de inventário técnico externo, evitando viagens sem reposição e controlando custos.
 * KPIs financeiros (Capital Imobilizado) e padronização por SKU
 * Alertas visuais de estoque mínimo e baixa rápida em 1 toque
