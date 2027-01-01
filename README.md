@@ -22,6 +22,10 @@ Aplicação web mobile-first para gestão de inventário técnico externo, evita
 * Histórico com classificação de manutenção (Preventiva vs. Corretiva)
 * **Tecnologias:** Python, Streamlit, SQLite, Pandas
 
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Demonstração Controle de Estoque v2.0" width="320">
+</p>
+
 ---
 
 ### ⚡ [AutoPreenchimento - Insucesso de Atividades](https://github.com/IghorArruda/autopreenchimento-insucesso).
