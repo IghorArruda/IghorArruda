@@ -32,11 +32,18 @@ Aplicação web mobile-first para gestão de inventário técnico externo, evita
 
 ---
 
-### ⚡ [AutoPreenchimento - Insucesso de Atividades](https://github.com/IghorArruda/autopreenchimento-insucesso).
+### ⚡ [AutoPreenchimento - Insucesso de Atividades (v2.0)](https://github.com/IghorArruda/autopreenchimento-insucesso).
 Ferramenta web que automatiza o relato padronizado de ocorrências em campo, cortando o tempo operacional em até 80%.
 * Extração automática de campos via Regex
 * Interface responsiva publicada no Streamlit Cloud
 * **Tecnologias:** Python, Streamlit, Regex
+
+
+## 🎥 Demonstração Geral (v2.0)
+
+<p align="left">
+  <img src="demo_autopreenchimento_v2_hd.gif" alt="Demonstração do AutoPreenchimento v2.0" width="320">
+</p>
 
 ---
 
