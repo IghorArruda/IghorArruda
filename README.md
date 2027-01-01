@@ -1,58 +1,67 @@
 ## Ighor Arruda
-**Analista de Dados & Operacoes | SQL · Python · Power BI | 8+ anos em ambientes corporativos**
+**Analista de Dados & Operações | SQL · Python · Power BI | +8 anos em ambientes corporativos**
 
-Profissional com formacao em Analise e Desenvolvimento de Sistemas e 8+ anos de experiencia em operacoes tecnicas de alta complexidade na Nestle. Desenvolvo solucoes proprias de automacao, analise de dados e visualizacao para otimizacao de processos operacionais.
+Profissional com formação em Análise e Desenvolvimento de Sistemas e mais de 8 anos de experiência em operações técnicas de alta complexidade na Nestlé. Desenvolvo soluções próprias de automação, análise de dados e indicadores visuais para otimização de processos operacionais.
 
 ---
 
-## 🛠️ Habilidades Tecnicas
+## 🛠️ Habilidades Técnicas
 
 **Bancos de Dados:** SQL Server, MySQL, PostgreSQL, SQLite, MongoDB  
-**Analise e Visualizacao:** Power BI (DAX, Power Query, ETL), Python (Pandas, NumPy, Streamlit), Excel Avancado  
+**Análise e Visualização:** Power BI (DAX, Power Query, ETL), Python (Pandas, NumPy, Streamlit), Excel Avançado  
 **Ferramentas:** Git, GitHub, VS Code  
 **Metodologias:** Scrum, Kanban  
 
 ---
 
-## 🚀 Projetos Destacados
+## 🚀 Projetos em Destaque
+
+### 📦 [Controle de Estoque de Peças (v2.0)](https://github.com/IghorArruda/controle-estoque-pecas)
+Aplicação web mobile-first para gestão de inventário técnico de campo, evitando deslocamentos sem peças de reposição e monitorando o giro e custos dos materiais.
+* KPIs financeiros em tempo real (Capital Imobilizado) e padronização por SKU
+* Alertas visuais automáticos de estoque mínimo e baixa rápida em 1 toque
+* Histórico rastreável com classificação de causa raiz (Manutenção Preventiva vs. Corretiva)
+* **Tecnologias:** Python, Streamlit, SQLite, Pandas
+
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Demonstração Controle de Estoque v2.0" width="320">
+</p>
+
+---
 
 ### ⚡ [AutoPreenchimento - Insucesso de Atividades](https://github.com/IghorArruda/autopreenchimento-insucesso)
-Aplicacao web para automatizar formatacao de insucessos de atividades de campo, reduzindo tempo de execucao em ate 80%.
-- Parse automatico de dados com Regex
-- Interface responsiva com Streamlit
-- Deploy em nuvem (Streamlit Cloud)
-- **Tecnologias:** Python, Streamlit, Regex
+Aplicação web para automatizar a formatação de insucessos de atividades de campo, eliminando retrabalho manual e reduzindo o tempo de execução em até 80%.
+* Extração automática (parse) de dados brutos com expressões regulares (Regex)
+* Interface responsiva hospedada em nuvem (Streamlit Cloud)
+* **Tecnologias:** Python, Streamlit, Regex
 
-### 📦 [Controle de Estoque de Pecas](https://github.com/IghorArruda/controle-estoque-pecas)
-Aplicacao web completa para controle de estoque pessoal de pecas de manutencao.
-- CRUD completo de produtos e movimentacoes
-- Alertas inteligentes de estoque minimo
-- Dashboard interativo com historico de consumo
-- **Tecnologias:** Python, Streamlit, SQLite, Pandas, Plotly
+---
 
-### 🗄️ [SQL Portfolio](https://github.com/IghorArruda/SQL-Portfolio)
-Colecao de consultas avancadas em SQL Server utilizando o banco AdventureWorks da Microsoft.
-- JOINs, GROUP BY, subconsultas e CTEs
-- VIEWS e PROCEDURES para automacao de relatorios
-- **Tecnologias:** SQL Server, T-SQL
+### 🗄️ [Portfólio SQL Server](https://github.com/IghorArruda/SQL-Portfolio)
+Coleção de consultas analíticas em SQL Server aplicadas ao banco corporativo AdventureWorks.
+* Cruzamentos complexos (JOINs), agregações (GROUP BY), subconsultas e CTEs
+* Criação de VIEWs e PROCEDURES para automação de relatórios
+* **Tecnologias:** SQL Server, T-SQL
+
+---
 
 ### 🧹 [Limpeza de Dados com Python](https://github.com/IghorArruda/python-data-cleaning)
-Projeto de tratamento e padronizacao de dados utilizando Pandas em dataset publico de vendas.
-- Tratamento de valores nulos e duplicatas
-- Padronizacao de textos e categorias
-- **Tecnologias:** Python, Pandas, NumPy, Jupyter Notebook
+Fluxo completo de higienização e padronização de dados utilizando Pandas em base comercial.
+* Tratamento de valores nulos, remoção de duplicatas e correção de tipos
+* Padronização de textos e categorias para análise exploratória
+* **Tecnologias:** Python, Pandas, NumPy, Jupyter Notebook
 
 ---
 
 ## 📫 Contato
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/ighor-arruda-77877824/)
-- 🌐 [Portfolio](https://ighorarruda.github.io)
+- 🌐 [Portfólio Web](https://ighorarruda.github.io)
 - 📧 ighor_arruda@hotmail.com
 
 ---
 
-## 📊 Estatisticas GitHub
+## 📊 Estatísticas GitHub
 
-![Estatisticas GitHub](https://github-readme-stats.vercel.app/api?username=IghorArruda&show_icons=true&theme=dark)
+![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=IghorArruda&show_icons=true&theme=dark)
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=IghorArruda&layout=compact&theme=dark)
