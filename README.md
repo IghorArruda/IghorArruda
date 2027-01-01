@@ -25,7 +25,7 @@ Aplicação web mobile-first para gestão de inventário técnico externo, evita
 
 ## 🎥 Demonstração Geral (v2.0)
 
-<p align="center">
+<p align="left">
   <img src="demo_controle_estoque_v2_hd.gif" alt="Demonstração do Controle de Estoque de Peças v2.0" width="320">
 </p>
 
