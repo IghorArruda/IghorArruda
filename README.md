@@ -24,7 +24,7 @@ Aplicação web mobile-first para gestão de inventário técnico externo, evita
 
 ---
 
-### ⚡ [AutoPreenchimento - Insucesso de Atividades](https://github.com)
+### ⚡ [AutoPreenchimento - Insucesso de Atividades](https://github.com/IghorArruda/autopreenchimento-insucesso).
 Ferramenta web que automatiza o relato padronizado de ocorrências em campo, cortando o tempo operacional em até 80%.
 * Extração automática de campos via Regex
 * Interface responsiva publicada no Streamlit Cloud
@@ -32,7 +32,7 @@ Ferramenta web que automatiza o relato padronizado de ocorrências em campo, cor
 
 ---
 
-### 🗄️ [Portfólio SQL Server](https://github.com/IghorArruda/autopreenchimento-insucesso).
+### 🗄️ [Portfólio SQL Server](https://github.com/IghorArruda/SQL-Portfolio).
 Consultas analíticas aplicadas ao banco corporativo AdventureWorks para extração de métricas comerciais.
 * Cruzamentos relacionais (JOINs), agregações (GROUP BY) e CTEs
 * Criação de VIEWs e rotinas automatizadas em T-SQL
@@ -40,7 +40,7 @@ Consultas analíticas aplicadas ao banco corporativo AdventureWorks para extraç
 
 ---
 
-### 🧹 [Limpeza de Dados com Python](https://github.com)
+### 🧹 [Limpeza de Dados com Python](https://github.com/IghorArruda/python-data-cleaning).
 Pipeline de higienização e padronização de dados comerciais com Pandas.
 * Tratamento de nulos, remoção de duplicatas e ajuste de categorias
 * **Tecnologias:** Python, Pandas, NumPy, Jupyter Notebook
