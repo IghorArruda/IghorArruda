@@ -22,10 +22,6 @@ Aplicação web mobile-first para gestão de inventário técnico externo, evita
 * Histórico com classificação de manutenção (Preventiva vs. Corretiva)
 * **Tecnologias:** Python, Streamlit, SQLite, Pandas
 
-<p align="center">
-  <img src="https://githubusercontent.com" alt="Demonstração Controle de Estoque v2.0" width="320">
-</p>
-
 ---
 
 ### ⚡ [AutoPreenchimento - Insucesso de Atividades](https://github.com)
@@ -36,7 +32,7 @@ Ferramenta web que automatiza o relato padronizado de ocorrências em campo, cor
 
 ---
 
-### 🗄️ [Portfólio SQL Server](https://github.com)
+### 🗄️ [Portfólio SQL Server](https://github.com/IghorArruda/autopreenchimento-insucesso).
 Consultas analíticas aplicadas ao banco corporativo AdventureWorks para extração de métricas comerciais.
 * Cruzamentos relacionais (JOINs), agregações (GROUP BY) e CTEs
 * Criação de VIEWs e rotinas automatizadas em T-SQL
